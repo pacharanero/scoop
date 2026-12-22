@@ -1,12 +1,12 @@
 {
-    "version": "0.31.0",
+    "version": "0.32.0",
     "description": "Local-first SNOMED CT toolchain: RF2 to NDJSON, SQLite, Parquet, embeddings, MCP server",
-    "homepage": "https://github.com/pacharanero/sct",
+    "homepage": "https://pacharanero.github.io/sct/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pacharanero/sct/releases/download/v0.31.0/sct-windows-x86_64.zip",
-            "hash": "a2d18f134f5fb8a26d1de48e64887191792cdd613b53673721fda28d155b58bf"
+            "url": "https://github.com/pacharanero/sct/releases/download/v0.32.0/sct-windows-x86_64.zip",
+            "hash": "2e24a957d285815e789e1044eeb3d81504565552bab0c9ae76412a8673d7d196"
         }
     },
     "bin": "sct.exe",
